@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import sqlite3 # store data in database
 
-df=pd.read_csv(r"C:\Users\Lenovo\Downloads\archive\Customer-Churn-Records.csv")
+df=pd.read_csv(r"Customer-Churn-Records.csv")
 # print(df.duplicated().sum())
 # print(df.head())
 # print(df.columns)
